@@ -199,7 +199,7 @@ The visual language comes from the objects this problem is about: **library chec
 
 ## AI development experience
 
-An AI coding assistant (**Claude Code**, Anthropic) was used during development, for planning, scaffolding, debugging and writing tests. Every change was checked by running the code: the automated tests, the API by hand with `curl`, and the UI through screenshots at desktop and phone widths. The five activities where it mattered most:
+An AI coding assistant (**Code0, Claude Code**, Anthropic) was used during development, for planning, scaffolding, debugging and writing tests. Every change was checked by running the code: the automated tests, the API by hand with `curl`, and the UI through screenshots at desktop and phone widths. The five activities where it mattered most:
 
 ### 1. Designing the data model and the "one active loan per item" rule
 
