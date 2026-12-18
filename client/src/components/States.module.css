@@ -1,0 +1,45 @@
+.loading {
+  height: 3px;
+  margin-block: var(--s6);
+  overflow: hidden;
+  background: var(--rule-soft);
+}
+
+.bar {
+  display: block;
+  width: 30%;
+  height: 100%;
+  background: var(--stamp);
+  animation: slide 900ms ease-in-out infinite alternate;
+}
+
+@keyframes slide {
+  to {
+    transform: translateX(233%);
+  }
+}
+
+.error,
+.empty {
+  display: grid;
+  justify-items: start;
+  gap: var(--s3);
+  padding: var(--s6);
+  border: 1.5px dashed var(--rule);
+  border-radius: var(--r-card);
+}
+
+.error h2,
+.empty h3 {
+  font-size: var(--step-1);
+}
+
+.error p,
+.empty p {
+  max-width: 52ch;
+  color: var(--ink-soft);
+}
+
+.error {
+  border-color: rgb(184 51 42 / 0.4);
+}

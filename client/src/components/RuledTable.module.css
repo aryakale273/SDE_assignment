@@ -1,0 +1,102 @@
+/* Tables styled like a ledger page: a heavy rule under the header, light rules between rows. */
+.wrap {
+  overflow-x: auto;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: var(--paper);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  padding: var(--s3) var(--s4);
+  border-bottom: 1.5px solid var(--ink);
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: var(--s3) var(--s4);
+  border-bottom: 1px solid var(--rule-soft);
+  vertical-align: middle;
+}
+
+.table tr:last-child td {
+  border-bottom: 0;
+}
+
+.table tbody tr:hover {
+  background: #f4f7fa;
+}
+
+.primary {
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.primary:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sub {
+  display: block;
+  max-width: 44ch;
+  overflow: hidden;
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.muted {
+  color: var(--ink-soft);
+}
+
+/* Qualified with .table so they beat the `.table th` / `.table td` alignment above. */
+.table .right {
+  text-align: right;
+}
+
+.table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Stack rows as small blocks on narrow screens. */
+@media (max-width: 640px) {
+  .stack thead {
+    display: none;
+  }
+
+  .stack tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: var(--s1) var(--s3);
+    padding: var(--s3) var(--s4);
+    border-bottom: 1px solid var(--rule-soft);
+  }
+
+  .stack td {
+    padding: 0;
+    border: 0;
+  }
+
+  .stack td[data-label]::before {
+    content: attr(data-label) ': ';
+    color: var(--ink-soft);
+    font-size: var(--step--1);
+  }
+
+  .stack .right,
+  .stack .num {
+    grid-column: 1 / -1;
+    text-align: left;
+  }
+}

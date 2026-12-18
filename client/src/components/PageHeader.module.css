@@ -1,0 +1,30 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-bottom: var(--s6);
+}
+
+.text {
+  display: grid;
+  gap: var(--s2);
+}
+
+.title {
+  font-size: var(--step-4);
+  font-variation-settings: var(--wide);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+
+.lede {
+  max-width: 60ch;
+  color: var(--ink-soft);
+}
+
+.actions {
+  display: flex;
+  gap: var(--s2);
+}

@@ -1,0 +1,52 @@
+.figure {
+  display: grid;
+  gap: var(--s3);
+  margin: 0;
+}
+
+.strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  max-width: 340px;
+}
+
+.block {
+  width: 22px;
+  height: 34px;
+  border-radius: 2px;
+}
+
+.home {
+  border: 1.5px solid var(--ink-soft);
+  background: transparent;
+}
+
+.out {
+  background: var(--stamp);
+}
+
+.overdue {
+  background: var(--overdue);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s4);
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend i {
+  display: inline-block;
+  width: 10px;
+  height: 14px;
+  border-radius: 1px;
+}

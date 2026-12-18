@@ -1,0 +1,13 @@
+{
+  "name": "boomerang-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Browser tests for the main Boomerang workflows",
+  "scripts": {
+    "test": "playwright test",
+    "install-browser": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66"
+  }
+}

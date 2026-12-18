@@ -1,0 +1,75 @@
+.dialog {
+  width: min(100% - 32px, var(--dialog-width));
+  max-height: calc(100vh - 48px);
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-card);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 24px 64px rgb(22 34 58 / 0.3);
+}
+
+.dialog::backdrop {
+  background: rgb(22 34 58 / 0.45);
+}
+
+.dialog[open] {
+  animation: rise 160ms ease-out;
+}
+
+.body {
+  display: grid;
+  gap: var(--s4);
+  padding: var(--s5);
+  border-top: 6px solid var(--stamp);
+}
+
+.header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: var(--s4);
+}
+
+.title {
+  font-size: var(--step-2);
+  font-variation-settings: var(--wide);
+}
+
+.close {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: -4px -8px 0 0;
+  border: 0;
+  border-radius: var(--r-control);
+  background: none;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.close:hover {
+  background: var(--rule-soft);
+  color: var(--ink);
+}
+
+.description {
+  margin-top: calc(-1 * var(--s2));
+  color: var(--ink-soft);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--s2);
+  padding-top: var(--s2);
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+
+dist/
+coverage/
+.env
+*.log
+.DS_Store
+# Personal preparation notes, not part of the submission
+INTERVIEW_GUIDE.md

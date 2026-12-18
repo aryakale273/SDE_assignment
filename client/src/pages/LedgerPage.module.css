@@ -1,0 +1,56 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: var(--s6);
+  padding-bottom: var(--s6);
+  margin-bottom: var(--s6);
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.headline {
+  max-width: 16ch;
+  font-size: clamp(var(--step-4), 5.2vw, 3.6rem);
+  font-variation-settings: 'wdth' 116;
+  font-weight: 820;
+  letter-spacing: -0.025em;
+  line-height: 1.02;
+}
+
+.subline {
+  margin-top: var(--s3);
+  font-size: var(--step-2);
+  font-variation-settings: 'wdth' 100;
+  font-weight: 450;
+  color: var(--ink-soft);
+}
+
+.group + .group {
+  margin-top: var(--s7);
+}
+
+.groupTitle {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s2);
+  margin-bottom: var(--s4);
+  font-size: var(--step-1);
+}
+
+.count {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: var(--s5);
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: var(--s5);
+  }
+}

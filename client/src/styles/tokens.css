@@ -1,0 +1,52 @@
+/*
+ * Boomerang design tokens.
+ * The look borrows from library checkout cards: cool cardstock, navy typewriter-ribbon ink,
+ * and rubber-stamp colours that carry meaning (blue = out, red = overdue, green = back).
+ */
+:root {
+  /* Colour */
+  --cardstock: #e7ecf1; /* page background */
+  --paper: #fbfcfd; /* cards, inputs */
+  --ink: #16223a; /* text */
+  --ink-soft: #4a5872; /* secondary text */
+  --rule: #c6d0dc; /* ruled lines, borders */
+  --rule-soft: #dde4ec;
+  --stamp: #2342c4; /* primary action + "out" stamp */
+  --stamp-dark: #1a3299;
+  --overdue: #b8332a;
+  --returned: #1f7448;
+  --soon: #a86a00; /* due within three days */
+  --tag: #edbb2c; /* card punch-hole ring */
+
+  /* Type: one family (Archivo) used at different widths. */
+  --font: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --wide: 'wdth' 118; /* display */
+  --narrow: 'wdth' 72; /* stamps */
+
+  /* Scale: 1.25 ratio from 16px */
+  --step--1: 0.8125rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.5625rem;
+  --step-3: 1.953rem;
+  --step-4: 2.441rem;
+  --step-5: 3.052rem;
+
+  /* Space (4px base) */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 72px;
+
+  /* Radius: small things are rounder than big things. */
+  --r-card: 4px;
+  --r-control: 6px;
+  --r-pill: 999px;
+
+  --page-width: 1120px;
+  --focus: 0 0 0 3px var(--paper), 0 0 0 5px var(--stamp);
+}

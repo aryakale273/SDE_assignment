@@ -1,0 +1,42 @@
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.track {
+  width: 120px;
+  height: 8px;
+  overflow: hidden;
+  border-radius: var(--r-pill);
+  background: var(--rule-soft);
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.good {
+  background: var(--returned);
+}
+
+.mixed {
+  background: var(--soon);
+}
+
+.poor {
+  background: var(--overdue);
+}
+
+.value {
+  min-width: 3.5ch;
+  font-weight: 650;
+  text-align: right;
+}
+
+.none {
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}

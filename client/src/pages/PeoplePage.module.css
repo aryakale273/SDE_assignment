@@ -1,0 +1,9 @@
+.onTimeHead {
+  width: 220px;
+}
+
+.overdue {
+  color: var(--overdue);
+  font-size: var(--step--1);
+  font-weight: 600;
+}

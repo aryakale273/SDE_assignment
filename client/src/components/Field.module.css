@@ -1,0 +1,60 @@
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.label {
+  font-size: var(--step--1);
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.control {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1.5px solid var(--rule);
+  border-radius: var(--r-control);
+  background: var(--paper);
+  transition: border-color 120ms;
+}
+
+.control:hover {
+  border-color: #a9b6c6;
+}
+
+.control:focus-visible {
+  border-color: var(--stamp);
+}
+
+textarea.control {
+  min-height: 84px;
+  resize: vertical;
+}
+
+.invalid {
+  border-color: var(--overdue);
+}
+
+.hint,
+.error {
+  font-size: var(--step--1);
+}
+
+.hint {
+  color: var(--ink-soft);
+}
+
+.error {
+  color: var(--overdue);
+  font-weight: 550;
+}
+
+.formError {
+  padding: var(--s3) var(--s4);
+  border-left: 3px solid var(--overdue);
+  background: rgb(184 51 42 / 0.07);
+  color: var(--overdue);
+  font-size: var(--step--1);
+  font-weight: 550;
+}

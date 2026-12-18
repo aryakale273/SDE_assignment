@@ -1,0 +1,185 @@
+/* Shared by the item and person pages. */
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: var(--s4);
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-left: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.back:hover {
+  color: var(--ink);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--s5);
+  padding-bottom: var(--s5);
+  margin-bottom: var(--s6);
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.title {
+  font-size: clamp(var(--step-4), 5vw, var(--step-5));
+  font-variation-settings: 'wdth' 116;
+  font-weight: 820;
+  letter-spacing: -0.02em;
+}
+
+.meta {
+  margin-top: var(--s2);
+  color: var(--ink-soft);
+  font-size: var(--step-1);
+}
+
+.notes {
+  max-width: 60ch;
+  margin-top: var(--s3);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(280px, 340px) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--s6);
+}
+
+.historySection:only-child {
+  grid-column: 1 / -1;
+  max-width: 760px;
+}
+
+@media (max-width: 860px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sectionTitle {
+  margin-bottom: var(--s4);
+  font-size: var(--step-1);
+}
+
+.cards {
+  display: grid;
+  gap: var(--s4);
+}
+
+/* A library book card: buff header strip, ruled lines, a red margin rule. */
+.libraryCard {
+  overflow-x: auto;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background:
+    linear-gradient(90deg, transparent 31px, rgb(184 51 42 / 0.35) 31px, rgb(184 51 42 / 0.35) 32px, transparent 32px),
+    var(--paper);
+  box-shadow: 0 1px 0 var(--rule), 0 3px 0 -1px var(--paper), 0 4px 0 -1px var(--rule);
+}
+
+.cardTitle {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s4);
+  padding: var(--s3) var(--s4) var(--s3) 44px;
+  border-bottom: 1.5px solid var(--ink);
+  font-variation-settings: var(--wide);
+  font-weight: 750;
+}
+
+.cardTitle span:last-child {
+  color: var(--ink-soft);
+  font-variation-settings: normal;
+  font-weight: 500;
+  font-size: var(--step--1);
+}
+
+.cardTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cardTable th {
+  padding: var(--s2) var(--s3);
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+  font-weight: 600;
+  text-align: left;
+}
+
+.cardTable th:first-child,
+.cardTable td:first-child {
+  padding-left: 44px;
+}
+
+.cardTable td {
+  height: 46px;
+  padding: var(--s2) var(--s3);
+  border-bottom: 1px solid var(--rule-soft);
+  white-space: nowrap;
+}
+
+.cardTable a {
+  font-weight: 600;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+}
+
+.blank td {
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.returnedCell {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+}
+
+.condition {
+  padding: 1px 6px;
+  border-radius: var(--r-pill);
+  background: var(--rule-soft);
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  text-transform: capitalize;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: var(--s5);
+}
+
+.spaced {
+  margin-top: var(--s7);
+}
+
+.sectionRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s3);
+}

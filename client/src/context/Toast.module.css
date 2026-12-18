@@ -1,0 +1,42 @@
+.region {
+  position: fixed;
+  inset: auto 0 24px 0;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  pointer-events: none;
+  z-index: 50;
+}
+
+.toast {
+  margin: 0;
+  padding: 10px 16px 10px 14px;
+  border-left: 4px solid var(--stamp);
+  border-radius: 4px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--step--1);
+  box-shadow: 0 6px 24px rgb(22 34 58 / 0.25);
+  animation: toast-in 180ms ease-out;
+}
+
+.success {
+  border-left-color: #5fc493;
+}
+
+.danger {
+  border-left-color: #ff8a7f;
+}
+
+@keyframes toast-in {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toast {
+    animation: none;
+  }
+}
